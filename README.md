@@ -35,32 +35,27 @@ With a proven track record in pre-sales, consulting, and full product lifecycle 
 ## Some Recent Project Highlights
 
 ![](assets/logos/burger-king.svg "Buger King")
-
-_2024_ | **Burger King Million Dollar Whooper**
+_2024_ ❘ **Burger King Million Dollar Whooper**
 
 * Generative AI tool campaign for the USA. Leveraging LLM, Text to Speech and generative images and videos	
 
 ![](assets/logos/diageo.svg "Diageo")
-
-_2023_ | **Diageo Ireland** 
+_2023_ ❘ **Diageo Ireland** 
 
 * Working with all brands and the strategy to prepare for the 2026 alcohol advertising blackout Data strategy for their Customer Data Platform (CDP)	
 
 ![](assets/logos/walmart.svg "Walmart")
+_2022-2024_ ❘ **Walmart.com + InHome Deliveries** 
 
-_2022-2024_ | **Walmart.com + InHome Deliveries** 
-
-* Managing 20+ Engineers working on walmart.com their internal incubator for innovation for InHome deliveries, smart door locks and secure IoT delivery boxes.	
+* Managing 20+ Engineers working on walmart.com their internal incubator for innovation for InHome deliveries, smart door locks and secure IoT delivery boxes.
 
 ![](assets/logos/morningstar.svg "Morningstar")
-
- _2020-2024_ | **Morningstar Centre of Excellence**
+ _2020-2024_ ❘ **Morningstar Centre of Excellence**
 
 * Part of the pitch team winning a 5 year CoE contract te replace China outsourcing to a LATAM nearshore. Scaling managed capacity of up-to 150 Engineers within 6 months	
 
 ![](assets/logos/playstation.svg "Playstation")
-
-_2019-2022_ | **Playstation Competition Center**
+_2019-2022_ ❘ **Playstation Competition Center**
 
 * Product Development for Sony's entry into E-Sports ahead of PS5 launch MVP build, cloud infrastructure & support over multiple years and MVP+ releases
 
