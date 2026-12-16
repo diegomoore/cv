@@ -19,7 +19,7 @@
 
 ## Summary
 
-A highly versatile Polymath Technologist with more than 24 years of experience delivering innovative digital products across agencies, startups, and enterprise environments. Able to bring a unique blend of technical depth, creative vision, and strategic thinking — shaping polished user experiences and scalable architectures across diverse technology stacks (.NET, LAMP, Java, MACH) and platforms (CMS, e-commerce, CRM, Mobile, IoT, Cloud Native).
+A highly versatile Polymath Technologist with more than 26+ years of experience delivering innovative digital products across agencies, startups, and enterprise environments. Able to bring a unique blend of technical depth, creative vision, and strategic thinking — shaping polished user experiences and scalable architectures across diverse technology stacks (.NET, LAMP, Java, MACH) and platforms (CMS, e-commerce, CRM, Mobile, IoT, Cloud Native).
 
 With a proven track record in pre-sales, consulting, and full product lifecycle delivery, I thrive in fast-paced, high-impact environments. I posses a leadership style that is both hands-on and collaborative, fostering high-performing teams and driving excellence in engineering practices.
 
@@ -32,16 +32,54 @@ With a proven track record in pre-sales, consulting, and full product lifecycle 
 * Passionate about driving innovation and pushing the boundaries of technology
 * Exposure to most industries: Publishing, Media, Telecoms, Entertainment, FinTech, Startups, Government, Pharma & Healthcare
 
+## Some Recent Project Highlights
+
+![](assets/logos/burger-king.svg "Buger King")
+
+_2024_ | **Burger King Million Dollar Whooper**
+
+* Generative AI tool campaign for the USA. Leveraging LLM, Text to Speech and generative images and videos	
+
+![](assets/logos/diageo.svg "Diageo")
+
+_2023_ | **Diageo Ireland** 
+
+* Working with all brands and the strategy to prepare for the 2026 alcohol advertising blackout Data strategy for their Customer Data Platform (CDP)	
+
+![](assets/logos/walmart.svg "Walmart")
+
+_2022-2024_ | **Walmart.com + InHome Deliveries** 
+
+* Managing 20+ Engineers working on walmart.com their internal incubator for innovation for InHome deliveries, smart door locks and secure IoT delivery boxes.	
+
+![](assets/logos/morningstar.svg "Morningstar")
+
+ _2020-2024_ | **Morningstar Centre of Excellence**
+
+* Part of the pitch team winning a 5 year CoE contract te replace China outsourcing to a LATAM nearshore. Scaling managed capacity of up-to 150 Engineers within 6 months	
+
+![](assets/logos/playstation.svg "Playstation")
+
+_2019-2022_ | **Playstation Competition Center**
+
+* Product Development for Sony's entry into E-Sports ahead of PS5 launch MVP build, cloud infrastructure & support over multiple years and MVP+ releases
+
+
 ## Professional Experience
 
 ### Founder & Principal Consultant ![mibstar](assets/logos/Mibstar-logo.svg "Mibstar Ventures logo")
 
-**Mibstar Ventures** 📍 London ⏳ 2016 – Present
+**Mibstar Ventures** 📍 UK / Colombia ⏳ 2016 – Present
 
 A boutique Technology Consultancy, Mibstar Ventures
 My personal Venture Building vessel I've established to capture on-going collaborations in start- up capacity over the years some of which are stealth or incubation phase.
 
-Previous projects below
+* **AI Venture Builder** — Almamuleto | 2x FinTechs (incubation)
+* **Digital Consulting** — Academia de Artes Guerrero
+* **Head of Technology** (Fractional) — Elephant Timber Supplies
+* **Consultancy** — Booker PLC & Wealth Habour
+
+Additional older projects below ↓
 
 ### Director of Backend Development ![monks](assets/logos/monks-technology-services.svg "Monks Technology Services logo")
 
@@ -252,10 +290,25 @@ I would highly recommend Diego as an innovator who will always be driven to be o
 ### 💬 Languages
 🇬🇧 **English** – Native / Professional 🇪🇸 **Spanish** – Native / Bilingual / Professional
 
+
+### Real (soft) skills
+
+* Leadership (5 Levels by John Maxwell)
+* Distributed asynchronous collaboration
+* Empathy & Self awareness
+* Financial Literacy
+
 ### Hard skills
+
 
 #### Software Development
 
+* Enterprise Architecture / UML / C4 Model
+* Software Development Life Cycle
+* Large Scale Agile
+* Architecture Definition (C4 Model)
+* Technical Product Definition & Development
+* Managed Capacity (Offshore / Nearshore)
 * ![Atlassian](assets/icons/svg/atlassian.svg "Atlassian logo")
 Atlassian Jira / Confluence / Notion 
 * ![GitHub](assets/icons/svg/github.svg "GitHub logo")
@@ -267,12 +320,16 @@ GitHub / Stash / Bitbucket
 Visual Studio 
 * ![GRAPHQL](assets/icons/svg/graphql.svg "GraphQL logo")
 GraphQL & RESTFull API Design 
-*  Enterprise Architecture / UML / C4 Model
-* Software Development Life Cycle
-* Large Scale Agile
-* Architecture Definition (C4 Model)
-* Technical Product Definition & Development
-* Managed Capacity (Offshore / Nearshore)
+
+#### Security & Compliance
+
+ * <abbr title="Security Asertion Markup Language">SAML</abbr> / oAuth / <abbr title="Public Key Infrastructure">PKI</abbr>
+ * PCI-DSS Compliance 
+ * Penetration Testing 
+ * ISO-27001 
+ * <abbr title="Health Insurance Portability and Accountability Act">HIPAA</abbr>
+ * Sarbanes Oxley (SoX)
+
 
 
 #### Data Persistence
@@ -323,22 +380,6 @@ GraphQL & RESTFull API Design
  * ![Jenkins](assets/icons/svg/jenkins.svg "Jenkins logo") Jenkins 
  * ![Docker](assets/icons/svg/docker.svg "Docker logo") Docker 
  * ![Jenkins](assets/icons/svg/nginx.svg "Nginx logo") Nginx 
-
-#### Security & Compliance
-
- * <abbr title="Security Asertion Markup Language">SAML</abbr> / oAuth / <abbr title="Public Key Infrastructure">PKI</abbr>
- * PCI-DSS Compliance 
- * Penetration Testing 
- * ISO-27001 
- * <abbr title="Health Insurance Portability and Accountability Act">HIPAA</abbr>
- * Sarbanes Oxley (SoX)
-
-### Real (soft) skills
-
-* Leadership (5 Levels by John Maxwell)
-* Distributed asynchronous collaboration
-* Empathy & Self awareness
-* Financial Literacy
 
 ## 👨🏼‍🎓 Education
 * **Seth Godin’s AltMBA**, 3rd cohort – A transformative leadership workshop focused on helping people navigate change and uncertainty.
