@@ -69,7 +69,7 @@ _2019-2022_ ❘ **Playstation Competition Center**
 A boutique Technology Consultancy, Mibstar Ventures
 My personal Venture Building vessel I've established to capture on-going collaborations in start- up capacity over the years some of which are stealth or incubation phase.
 
-* **AI Venture Builder** — Almamuleto | 2x FinTechs (incubation)
+* **AI Venture Builder** — Almamuleto, 2x FinTechs (incubation)
 * **Digital Consulting** — Academia de Artes Guerrero
 * **Head of Technology** (Fractional) — Elephant Timber Supplies
 * **Consultancy** — Booker PLC & Wealth Habour
